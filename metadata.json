@@ -1,0 +1,9 @@
+{
+  "name": "宠缘 PetConnect",
+  "description": "一个温暖的宠物领养平台，连接流浪动物与充满爱心的家庭。提供宠物发现、详细信息查看、在线聊天、申请表填写及AI智能领养助手功能。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
